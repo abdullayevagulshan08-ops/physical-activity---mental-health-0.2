@@ -1,0 +1,96 @@
+{
+  "name": "Gulshanoy",
+  "surname": "Abdullayeva",
+  "dob": "2006-01-31",
+  "student_id": "00019918",
+  "total_score": 0,
+  "result": "",
+  "answers": [
+    {
+      "question": "How often do you engage in any form of physical activity (walking, sport, gym, etc.)?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "After engaging in physical activity, how do you generally feel?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel persistent low mood or sadness throughout the day?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How would you rate your energy levels on a typical day?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you experience difficulty concentrating or thinking clearly?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How well do you sleep on most nights?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel anxious or tense without a clear reason?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel emotionally drained or mentally exhausted?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often does physical activity form a planned part of your weekly routine?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel a sense of accomplishment or satisfaction after completing tasks?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How frequently do you experience physical symptoms such as headaches, muscle tension, or fatigue?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you engage in social or group physical activities (team sports, group fitness, walks with friends)?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel motivated to start tasks or activities during the day?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel a sense of hopelessness or that things will not improve?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How would you describe your overall mood over the past two weeks?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you use sedentary leisure activities (scrolling, gaming, watching screens) for more than 4 hours daily?",
+      "selected_option": "",
+      "score": 0
+    },
+    {
+      "question": "How often do you feel that your mind feels sharp and alert during the day?",
+      "selected_option": "",
+      "score": 0
+    }
+  ],
+  "version": 1.1
+}
